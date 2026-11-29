@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Liquid OS",
+    "slug": "liquid-os",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05070F",
+    "android": {
+      "package": "com.liquidos.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-fg.png",
+        "backgroundImage": "./assets/adaptive-bg.png",
+        "monochromeImage": "./assets/adaptive-mono.png"
+      },
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "37b04d99-4c1b-4654-a4e6-2dcbd23c29b7"
+      }
+    }
+  }
+}
